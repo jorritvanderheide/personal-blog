@@ -1,10 +1,9 @@
 +++
 title = "Designing the practice of signing and watermarking: a PhD position paper"
-summary = "A first concept of my PhD: designing small things for signing and watermarking with identity wallets, and putting them into everyday use to see how a practice forms."
-date = 2026-11-30T19:02:48Z
+summary = "PhD position paper"
+date = 2026-12-01T08:13:27Z
 generator = "micropub"
 references = ["KICDigitalIdentities2024", "kuijerPracticesUnitDesign2013b", "zimmermanResearchDesignMethod2007"]
-draft = true
 +++
 
 ## Position

@@ -24,7 +24,7 @@ I want to combine this with social practice theory, which focuses not on how a s
 
 This also ties in with transforming practices, a design approach to social practice theory. It looks at how groups of stakeholders with a shared issue can transform their existing practice into something else. That combines design with a look at how practices change, and it’s what we want to do: shape the emerging practice of digital signing through design. It assumes an existing practice, though, and signing doesn’t have one yet, so I still have to work out how that fits.
 
-In practice, I plan to combine a few prototyping-based approaches. One is autobiographical design, where I prototype something using myself. Another is iterative prototyping and testing in a stakeholder setting with one of the consortium partners. I might also add design probes in specific settings, for example at ICT Netwerk Nijmegen, where I’m involved.
+In practice, I plan to combine a few prototyping-based approaches. One is autobiographical design, where I prototype something and use it myself. Another is iterative prototyping and testing in a stakeholder setting with one of the consortium partners. I might also add design probes in specific settings, for example at communities I am already involved in.
 
 ### Knowledge this generates
 

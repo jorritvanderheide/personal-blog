@@ -37,7 +37,7 @@ These are ideas, not a plan.
 - **Signed autobiographical log:** I want to make a quick tool to sign my own content, like blog posts, for example as a plugin for platforms I use a lot, and maybe try a physical watermark for paper documents. I’ll keep a log of what feels good and what breaks, so I learn the practice from the inside before I ask anyone else to join.
 - **Prototyping at INN or Hackerspace Nijmegen:** I organise the meetups for ICT Netwerk Nijmegen, and the ticket is already in the identity wallet. Next, people could share a visiting card that they sign and others verify, in the meetup’s breakout groups or in the hackerspace I’m part of. I’m already part of these communities, so introducing signing tools takes little effort.
 - **Evolving a design with a consortium partner:** I’d like to find one partner and develop a design with them over time, starting from a signing situation in their own practice. The design changes as they use it, and that’s where my design work meets the toolset. I want to see what signing changes in their practice, and it keeps me close to the consortium’s work.
-- **Public portfolio:** I’ll post online what I make while I make it. Publishing early makes that the thesis can point to that as evidence.
+- **Public portfolio:** I’ll post what I make on a public portfolio. The thesis can cite that dated record as evidence of the design process.
 
 ## Thesis
 

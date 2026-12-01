@@ -40,7 +40,9 @@ From top to bottom:
    the top of the page and to each section, then to References and Cite
    this post. Folded above the text, or, where the screen is wide enough,
    in a column beside it, fixed in place as the page scrolls; the page has
-   both, and shows one. It isn't printed.
+   both, and shows one. The column is `hidden` and the CSS shows it where
+   it fits, so a reader mode, which leaves the CSS out, shows only the
+   folded one. It isn't printed.
 3. The text, with footnotes, then a thin rule, as the footnotes have above
    them, to set it apart from the sections that follow.
 4. **References**: `references` in order, each with `id="ref-<key>"`, which

@@ -396,7 +396,8 @@ button.copy-icon svg {
 
 /* A longer post's table of contents. It is in the page twice: folded above
    the text, and in a column beside it that stays in view as the reader
-   scrolls, where the screen is wide enough. Only one of them shows. */
+   scrolls, where the screen is wide enough. Only one of them shows: the
+   column is hidden, which a reader mode keeps to, and shown where it fits. */
 details.contents {
   margin-bottom: 1.5rem;
 }
@@ -416,10 +417,6 @@ details.contents {
 
 .contents li {
   margin-bottom: 0.4rem;
-}
-
-div.contents {
-  display: none;
 }
 
 div.contents p {

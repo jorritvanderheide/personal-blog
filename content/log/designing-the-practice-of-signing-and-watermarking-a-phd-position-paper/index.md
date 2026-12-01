@@ -1,5 +1,5 @@
 +++
-title = "Designing the practice of signing and watermarking: a PhD position paper"
+title = "Designing the practice of signing and watermarking"
 summary = "PhD position paper"
 date = 2026-12-01T08:13:27Z
 generator = "micropub"

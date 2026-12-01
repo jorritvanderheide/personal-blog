@@ -3,7 +3,7 @@ title = "Designing the practice of signing and watermarking"
 summary = "PhD position paper"
 date = 2026-12-01T08:13:27Z
 generator = "micropub"
-references = ["KICDigitalIdentities2024", "kuijerPracticesUnitDesign2013b", "zimmermanResearchDesignMethod2007"]
+references = ["KICDigitalIdentities2024", "kuijerPracticesUnitDesign2013b", "shoveDynamicsSocialPractice2012", "zimmermanResearchDesignMethod2007"]
 +++
 
 ## Position
@@ -20,7 +20,7 @@ In my reading of the proposal ([*KIC Digital Identities*, 2024](#ref-KICDigitalI
 
 Research through design is the main lens for this PhD. I make things that suggest how signing could work, and I learn from how people use them along the way.
 
-I want to combine this with social practice theory, which focuses not on how a single person interacts with a design, but on how people together form practices through three things: materials, competences and meanings. Each of these influences how the practice is shaped.
+I want to combine this with social practice theory, which focuses not on how a single person interacts with a design, but on how people together form practices through three things: materials, competences and meanings ([Shove et al., 2012](#ref-shoveDynamicsSocialPractice2012)). Each of these influences how the practice is shaped.
 
 This also ties in with transforming practices, a design approach to social practice theory. It looks at how groups of stakeholders with a shared issue can transform their existing practice into something else. That combines design with a look at how practices change, and it’s what we want to do: shape the emerging practice of digital signing through design. It assumes an existing practice, though, and signing doesn’t have one yet, so I still have to work out how that fits.
 
@@ -28,7 +28,7 @@ In practice, I plan to combine a few prototyping-based approaches. One is autobi
 
 ### Knowledge this generates
 
-What I want to produce is an account of how signing forms as a practice around my designs, and design principles for signing that my prototypes have tested. The principles go into a design document that the consortium’s toolset follows.
+What I want to produce is an account of how signing forms as a practice around my designs, and design principles for signing that my prototypes have tested. The principles go into a design document that the toolset made by Marc will follow.
 
 ### Design ideas
 
@@ -37,7 +37,7 @@ These are ideas, not a plan.
 - **Signed autobiographical log:** I want to make a quick tool to sign my own content, like blog posts, for example as a plugin for platforms I use a lot, and maybe try a physical watermark for paper documents. I’ll keep a log of what feels good and what breaks, so I learn the practice from the inside before I ask anyone else to join.
 - **Prototyping at INN or Hackerspace Nijmegen:** I organise the meetups for ICT Netwerk Nijmegen, and the ticket is already in the identity wallet. Next, people could share a visiting card that they sign and others verify, in the meetup’s breakout groups or in the hackerspace I’m part of. I’m already part of these communities, so introducing signing tools takes little effort.
 - **Evolving a design with a consortium partner:** I’d like to find one partner and develop a design with them over time, starting from a signing situation in their own practice. The design changes as they use it, and that’s where my design work meets the toolset. I want to see what signing changes in their practice, and it keeps me close to the consortium’s work.
-- **Public portfolio:** I’ll post what I make while I make it. The knowledge is in what I made and what it did in use, so the thesis can point to that trail.
+- **Public portfolio:** I’ll post online what I make while I make it. Publishing early makes that the thesis can point to that as evidence.
 
 ## Thesis
 

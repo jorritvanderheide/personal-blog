@@ -1,7 +1,7 @@
 {
   description = "BW20 personal blog";
 
-  inputs.nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
+  inputs.nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
 
   outputs =
     { self, nixpkgs }:

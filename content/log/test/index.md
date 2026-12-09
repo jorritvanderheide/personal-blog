@@ -7,10 +7,6 @@ references = ["jacobsAuthenticityCrisis2024"]
 draft = true
 +++
 
-------------------------------------------------------------------------
-
 This is a note
 
 I have read ([2024, p. 4](#ref-jacobsAuthenticityCrisis2024))
-
-------------------------------------------------------------------------

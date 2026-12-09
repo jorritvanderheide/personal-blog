@@ -4,6 +4,7 @@ summary = "PhD position paper"
 date = 2026-12-01T08:13:27Z
 generator = "micropub"
 references = ["KICDigitalIdentities2024", "kuijerPracticesUnitDesign2013b", "shoveDynamicsSocialPractice2012", "zimmermanResearchDesignMethod2007"]
+withdrawn = 2026-12-09T11:34:41Z
 +++
 
 ## Position
